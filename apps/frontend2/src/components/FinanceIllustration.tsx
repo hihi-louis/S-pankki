@@ -2,7 +2,7 @@ import art from "../assets/welcome-illustration.svg";
 
 /**
  * Welcome-screen illustration: a person on a chair looking at a big phone. The phone shows a small version of the app
- * (a ring with the safe-to-spend amount, the daily figure, a bar of the three baskets and the Ask Sipi button). Twinkling sparkles are drawn on top in the app's colours.
+ * (the safe-to-spend amount, a donut, a progress bar and the Ask Sipi button). Twinkling sparkles are drawn on top in the app's colours.
  * Decorative only. The picture is "Payment Information" by Storyset (Freepik), edited here: the phone screen was replaced.
  */
 const SPARKLE = "M0 -9 L2.4 -2.4 L9 0 L2.4 2.4 L0 9 L-2.4 2.4 L-9 0 L-2.4 -2.4Z";
