@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
-import type { LoanStatusResponse, PlansOverview, Recommendation, SummaryResponse } from "@sbank/shared";
-import { getLoanStatus, getPlans, getRecommendations, getSummary } from "../api";
+import type { LoanStatusResponse, Recommendation, SummaryResponse } from "@sbank/shared";
+import { getLoanStatus, getRecommendations, getSummary } from "../api";
 import { BasketPie } from "../components/BasketPie";
-import { PlanStrip } from "../components/PlanStrip";
 import { LoanStrip } from "../components/LoanStrip";
 import { RecommendationCarousel } from "../components/RecommendationCarousel";
 import { eur } from "../lib/format";
@@ -31,12 +30,10 @@ export function HomeScreen({ customerId, nav }: Props) {
   const [data, setData] = useState<SummaryResponse | null>(null);
   const [recs, setRecs] = useState<Recommendation[] | null>(null);
   const [loan, setLoan] = useState<LoanStatusResponse | null>(null);
-  const [plan, setPlan] = useState<PlansOverview | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     getSummary(customerId).then(setData).catch((e: Error) => setError(e.message));
-    getPlans(customerId).then(setPlan).catch(() => setPlan(null));
     getLoanStatus(customerId).then(setLoan).catch(() => setLoan(null));
     getRecommendations(customerId).then((r) => setRecs(r.items)).catch(() => setRecs([]));
   }, [customerId]);
@@ -90,14 +87,6 @@ export function HomeScreen({ customerId, nav }: Props) {
           </div>
         )}
       </section>
-
-      {plan && (plan.goals.length > 0 || plan.weeklyLimit) && (
-        <section className="block rise" style={rise(3)}>
-          <div className="eyebrow">Plans</div>
-          <h2 className="h-display">Your plan</h2>
-          <PlanStrip overview={plan} onOpen={() => nav.open({ name: "plans" })} />
-        </section>
-      )}
     </main>
   );
 }
