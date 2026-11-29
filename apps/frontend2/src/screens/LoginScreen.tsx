@@ -63,7 +63,6 @@ export function LoginScreen({ onLogin, initialError }: Props) {
             Sign up
           </button>
         </p>
-        <p className="welcome-note">Demo only: there is no password. All data is synthetic.</p>
       </div>
     </main>
   );

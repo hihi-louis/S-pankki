@@ -2571,6 +2571,16 @@ img.login-mark {
   min-height: 54px;
   border-radius: 14px;
   font-size: 17px;
+  background: var(--green-900);
+  color: #fff;
+}
+.welcome-cta:active:not(:disabled) {
+  background: var(--green-700);
+}
+.welcome-cta:disabled {
+  background: var(--green-900);
+  color: #fff;
+  opacity: 0.6;
 }
 .welcome-signup {
   margin: 4px 0 0;
@@ -2589,10 +2599,4 @@ img.login-mark {
 }
 .welcome-link:disabled {
   opacity: 0.5;
-}
-.welcome-note {
-  margin: 4px 0 0;
-  text-align: center;
-  font-size: 11px;
-  color: var(--subtle);
 }
