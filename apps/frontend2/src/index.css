@@ -2588,8 +2588,19 @@ img.login-mark {
   background: var(--green-900);
   color: #fff;
 }
+.welcome-cta {
+  border: 0;
+  box-shadow: none;
+  outline: none;
+}
+.welcome-cta:hover:not(:disabled) {
+  background: var(--green-900);
+}
+/* No ring around the button: keyboard focus and pressing are shown by a slightly lighter green */
+.welcome-cta:focus-visible:not(:disabled),
 .welcome-cta:active:not(:disabled) {
   background: var(--green-700);
+  outline: none;
 }
 .welcome-cta:disabled {
   background: var(--green-900);

@@ -54,7 +54,7 @@ export function LoginScreen({ onLogin, initialError }: Props) {
             {error}
           </p>
         )}
-        <button type="button" className="cta welcome-cta" disabled={busy} onClick={() => void enter()} autoFocus>
+        <button type="button" className="cta welcome-cta" disabled={busy} onClick={() => void enter()}>
           {busy ? "Signing in…" : "Continue"}
         </button>
         <p className="welcome-signup">
