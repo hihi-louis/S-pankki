@@ -1,0 +1,9 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": { "buildCommand": "npm run build --workspace=frontend2" },
+  "deploy": {
+    "startCommand": "npm run preview --workspace=frontend2 -- --port $PORT",
+    "healthcheckPath": "/",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
