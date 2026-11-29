@@ -2489,3 +2489,110 @@ img.login-mark {
 .card > * {
   min-width: 0;
 }
+
+/* ---------- Welcome (login) screen ---------- */
+.welcome {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: calc(env(safe-area-inset-top) + 36px) 24px calc(env(safe-area-inset-bottom) + 20px);
+  background: var(--surface);
+}
+.welcome-top {
+  text-align: center;
+}
+.wordmark {
+  display: inline-flex;
+  align-items: flex-start;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--green-700);
+}
+.wordmark-spark {
+  display: inline-grid;
+  margin: 2px 0 0 2px;
+  color: var(--green-700);
+}
+.wordmark-spark svg {
+  width: 20px;
+  height: 20px;
+}
+.tagline {
+  max-width: 270px;
+  margin: 14px auto 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.welcome-art {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  padding: 12px 0;
+}
+.finance-art {
+  width: min(108%, 380px);
+  margin-inline: -4%;
+  height: auto;
+  overflow: visible;
+}
+.fa-float {
+  animation: fa-float 4.5s ease-in-out infinite;
+}
+.fa-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fa-twinkle 2.8s ease-in-out infinite;
+}
+.fa-d1 { animation-delay: 0s; }
+.fa-d2 { animation-delay: 0.9s; }
+.fa-d3 { animation-delay: 1.8s; }
+@keyframes fa-float {
+  50% { transform: translateY(-5px); }
+}
+@keyframes fa-twinkle {
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.welcome-cta {
+  width: 100%;
+  min-height: 54px;
+  border-radius: 14px;
+  font-size: 17px;
+}
+.welcome-signup {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 15px;
+  color: var(--ink);
+}
+.welcome-link {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-weight: 700;
+  color: var(--green-700);
+  cursor: pointer;
+}
+.welcome-link:disabled {
+  opacity: 0.5;
+}
+.welcome-note {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 11px;
+  color: var(--subtle);
+}
