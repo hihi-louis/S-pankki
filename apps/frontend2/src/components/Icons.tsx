@@ -31,6 +31,13 @@ export const IconHome = () => (
   <svg {...base} width={22} height={22}><path d="M4 11l8-7 8 7M6 10v9h12v-9M10 19v-5h4v5" /></svg>
 );
 /** Sipi: a big and a small sparkle. */
+/** Solid version of the sparkle, for the Ask Sipi button. */
+export const IconSparkleFilled = () => (
+  <svg {...base} width={22} height={22} fill="currentColor"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8L11 3zM18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" /></svg>
+);
+export const IconUser = () => (
+  <svg {...base} width={22} height={22}><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
+);
 export const IconSparkle = () => (
   <svg {...base} width={22} height={22}><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8L11 3zM18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" /></svg>
 );

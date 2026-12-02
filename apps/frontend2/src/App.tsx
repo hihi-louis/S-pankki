@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import type { CustomerProfile } from "@sbank/shared";
 import { chatStream, getCustomer } from "./api";
 import { AvatarMenu } from "./components/AvatarMenu";
-import { IconArrowLeft, IconSparkle } from "./components/Icons";
+import { IconArrowLeft, IconSparkleFilled } from "./components/Icons";
 import { ChatScreen } from "./screens/ChatScreen";
 import type { ChatMsg } from "./screens/ChatScreen";
 import { BasketScreen } from "./screens/BasketScreen";
@@ -156,7 +156,7 @@ function Session({ customer, onLogout }: { customer: CustomerProfile; onLogout: 
       )}
       {tab === "home" && (
         <button className="fab" onClick={() => setTab("chat")}>
-          <IconSparkle />
+          <IconSparkleFilled />
           Ask Sipi
         </button>
       )}
