@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { getLoanStatus } from "../api";
+import { IconUser } from "./Icons";
 import { demoLoanOpen, setDemoLoanOpen } from "../lib/demo";
 
-/** Round button with the last digits of the customer ID; opens a small menu to switch customer. */
+/** Round profile button; opens a small menu to switch customer. */
 export function AvatarMenu({ customerId, onLogout }: { customerId: string; onLogout: () => void }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -30,7 +31,7 @@ export function AvatarMenu({ customerId, onLogout }: { customerId: string; onLog
   return (
     <div className="avatar-wrap" ref={ref}>
       <button className="avatar" aria-haspopup="menu" aria-expanded={open} aria-label={`Account ${customerId}`} onClick={() => setOpen((o) => !o)}>
-        {customerId.slice(-2)}
+        <IconUser />
       </button>
       {open && (
         <div className="menu" role="menu">
